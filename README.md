@@ -1,9 +1,9 @@
 <p align="center">
-  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=majidjalayi12-png"><img src="https://www.gitskins.com/api/section/stack?username=majidjalayi12-png&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F371844773%3Fv%3D4" alt="majidjalayi12-png stack visual" /></a>
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=majidaiverse"><img src="https://www.gitskins.com/api/section/stack?username=majidaiverse&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F371844773%3Fv%3D4" alt="majidaiverse stack visual" /></a>
 </p>
 
 <p align="center">
-  <img src="https://www.gitskins.com/api/section/projects?username=majidjalayi12-png&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F371844773%3Fv%3D4" alt="majidjalayi12-png projects visual" />
+  <img src="https://www.gitskins.com/api/section/projects?username=majidaiverse&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F371844773%3Fv%3D4" alt="majidaiverse projects visual" />
 </p>
 
 <div align="center">
@@ -11,10 +11,10 @@
 <h1>majid</h1>
 <p><b>Product-minded developer</b></p>
 <p><a href="https://github.com/DenverCoder1/readme-typing-svg"><img src="https://readme-typing-svg.demolab.com/?font=JetBrains+Mono&weight=600&size=22&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=720&lines=Product-minded%20developer" alt="" /></a></p>
-<p><a href="https://github.com/majidjalayi12-png"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
-<p><img src="https://komarev.com/ghpvc/?username=majidjalayi12-png&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
-<img src="https://img.shields.io/github/followers/majidjalayi12-png?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
-<img src="https://img.shields.io/github/stars/majidjalayi12-png?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
+<p><a href="https://github.com/majidaiverse"><img src="https://img.shields.io/badge/GitHub-Follow-24292f?style=for-the-badge&amp;labelColor=1e1b4b&amp;logo=github&amp;logoColor=white" alt="GitHub: Follow" /></a></p>
+<p><img src="https://komarev.com/ghpvc/?username=majidaiverse&label=Profile%20views&color=7c3aed&style=flat" alt="Profile views" />
+<img src="https://img.shields.io/github/followers/majidaiverse?label=Followers&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/majidaiverse?affiliations=OWNER&label=Stars&style=flat&color=7c3aed&labelColor=1e1b4b&logo=github" alt="GitHub stars" /></p>
 </div>
 
 ## About
