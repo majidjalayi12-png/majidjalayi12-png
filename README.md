@@ -36,7 +36,7 @@
 
 ## Contact
 
-<a href="https://github.com/majidjalayi12-png">GitHub</a>
+<a href="https://github.com/majidaiverse">GitHub</a>
 
 <img src="https://www.gitskins.com/readme-assets/resume-wave-footer.svg" width="100%" alt="" />
 
